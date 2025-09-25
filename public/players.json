@@ -1,0 +1,98 @@
+[
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerRole": "Batsman",
+    "playerRating": 96,
+    "price": 8500000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerRole": "Batsman",
+    "playerRating": 93,
+    "price": 7800000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerRole": "Batsman",
+    "playerRating": 91,
+    "price": 7200000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerRole": "Bowler",
+    "playerRating": 94,
+    "price": 7900000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerRole": "All-rounder",
+    "playerRating": 90,
+    "price": 7300000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerRole": "Wicketkeeper Batsman",
+    "playerRating": 89,
+    "price": 7000000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerRole": "Bowler",
+    "playerRating": 88,
+    "price": 6800000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerRole": "Wicketkeeper Batsman",
+    "playerRating": 92,
+    "price": 7400000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerRole": "Batsman",
+    "playerRating": 89,
+    "price": 7100000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Kagiso Rabada",
+    "playerCountry": "South Africa",
+    "playerRole": "Bowler",
+    "playerRating": 87,
+    "price": 6700000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "MS Dhoni",
+    "playerCountry": "India",
+    "playerRole": "Wicketkeeper Batsman",
+    "playerRating": 93,
+    "price": 7600000
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/Q3r8yChg/Virat-Kohli-in-PMO-New-Delhi.jpg",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-rounder",
+    "playerRating": 86,
+    "price": 6500000
+  }
+]
