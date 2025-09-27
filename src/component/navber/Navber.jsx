@@ -1,7 +1,7 @@
 import React from 'react';
 import navImg from "../../assets/logo.png"
 import dollarPng from "../../assets/images.png"
-const  Navber = () => {
+const  Navber = ({avilablaBlance}) => {
 
   return (
  
@@ -13,7 +13,7 @@ const  Navber = () => {
       </div>
          <div className="flex items-center">
              <button className="btn">
-              <span className="mr-1">600000000</span>
+              <span className="mr-1">{avilablaBlance}</span>
               <span className="mr-1">Coin</span>
               <img class="rounded-4xl w-[25px]" src={dollarPng} alt="" />
              </button>

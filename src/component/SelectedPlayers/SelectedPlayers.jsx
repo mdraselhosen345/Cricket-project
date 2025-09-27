@@ -2,8 +2,8 @@ import React from 'react';
 
 const SelectedPlayers = () => {
     return (
-        <div>
-            <h1>S</h1>
+        <div className='max-w-[1250px] mx-auto  '>
+            djfhdjhg
         </div>
     );
 };
